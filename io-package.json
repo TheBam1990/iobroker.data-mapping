@@ -1,0 +1,73 @@
+{
+  "common": {
+    "name": "data-mapping",
+    "version": "0.1.2",
+    "news": {
+      "0.1.0": {
+        "en": "Initial adapter with configurable state-to-state mappings, multi-target support and optional bidirectional sync",
+        "de": "Erste Adapterversion mit konfigurierbaren Datenpunkt-Mappings, Mehrfachzielen und optionaler bidirektionaler Synchronisierung"
+      },
+      "0.1.1": {
+        "en": "Add object picker target columns and automatically disable reverse sync for multi-target mappings",
+        "de": "Zielspalten mit Objekt-Auswahl ergaenzt und Rueckrichtung bei Mehrfachzielen automatisch deaktiviert"
+      },
+      "0.1.2": {
+        "en": "Disable the reverse checkbox in the admin table when more than one target is configured",
+        "de": "Rueckrichtungs-Checkbox in der Admin-Tabelle deaktiviert, wenn mehr als ein Ziel konfiguriert ist"
+      }
+    },
+    "titleLang": {
+      "en": "Data-Mapping",
+      "de": "Data-Mapping"
+    },
+    "desc": {
+      "en": "Maps ioBroker state changes to one or more target states with optional reverse direction and loop protection.",
+      "de": "Mappt ioBroker-Datenpunkt-Aenderungen auf einen oder mehrere Ziel-Datenpunkte mit optionaler Rueckrichtung und Loop-Schutz."
+    },
+    "authors": [
+      "ioBroker User"
+    ],
+    "keywords": [
+      "mapping",
+      "states",
+      "sync",
+      "copy",
+      "datapoints"
+    ],
+    "license": "MIT",
+    "platform": "Javascript/Node.js",
+    "main": "main.js",
+    "icon": "data-mapping.svg",
+    "enabled": true,
+    "extIcon": "https://raw.githubusercontent.com/your-name/ioBroker.data-mapping/main/admin/data-mapping.svg",
+    "readme": "https://github.com/your-name/ioBroker.data-mapping/blob/main/README.md",
+    "loglevel": "info",
+    "mode": "daemon",
+    "type": "logic",
+    "compact": true,
+    "connectionType": "local",
+    "dataSource": "push",
+    "adminUI": {
+      "config": "json"
+    },
+    "dependencies": [
+      {
+        "js-controller": ">=5.0.0"
+      }
+    ],
+    "globalDependencies": [
+      {
+        "admin": ">=6.0.0"
+      }
+    ]
+  },
+  "native": {
+    "enabled": true,
+    "writeAck": true,
+    "syncOnStart": false,
+    "loopGuardMs": 1500,
+    "mappings": []
+  },
+  "objects": [],
+  "instanceObjects": []
+}

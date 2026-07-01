@@ -1,0 +1,35 @@
+{
+  "name": "iobroker.data-mapping",
+  "version": "0.1.2",
+  "description": "ioBroker adapter for mapping one state to one or more target states with optional bidirectional sync",
+  "author": "ioBroker User",
+  "homepage": "https://github.com/your-name/ioBroker.data-mapping",
+  "license": "MIT",
+  "main": "main.js",
+  "keywords": [
+    "iobroker",
+    "mapping",
+    "states",
+    "sync",
+    "copy"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/your-name/ioBroker.data-mapping.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@iobroker/adapter-core": "^3.2.3"
+  },
+  "devDependencies": {},
+  "scripts": {
+    "start": "node main.js",
+    "test": "node --check main.js"
+  },
+  "bugs": {
+    "url": "https://github.com/your-name/ioBroker.data-mapping/issues"
+  },
+  "readmeFilename": "README.md"
+}

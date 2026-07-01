@@ -1,0 +1,190 @@
+{
+  "type": "tabs",
+  "items": {
+    "general": {
+      "type": "panel",
+      "label": {
+        "en": "General",
+        "de": "Allgemein"
+      },
+      "items": {
+        "enabled": {
+          "type": "checkbox",
+          "label": {
+            "en": "Enable mappings",
+            "de": "Mappings aktivieren"
+          },
+          "xs": 12,
+          "sm": 6
+        },
+        "writeAck": {
+          "type": "checkbox",
+          "label": {
+            "en": "Write target states with ack=true",
+            "de": "Ziel-Datenpunkte mit ack=true schreiben"
+          },
+          "help": {
+            "en": "Recommended to avoid triggering adapters as if the value was a manual command. Disable this if the target state must receive commands.",
+            "de": "Empfohlen, damit Adapter den Wert nicht als manuellen Befehl behandeln. Deaktivieren, wenn das Ziel einen Befehl erhalten soll."
+          },
+          "xs": 12,
+          "sm": 6
+        },
+        "syncOnStart": {
+          "type": "checkbox",
+          "label": {
+            "en": "Sync all active mappings once on adapter start",
+            "de": "Alle aktiven Mappings beim Adapterstart einmal synchronisieren"
+          },
+          "xs": 12,
+          "sm": 6
+        },
+        "loopGuardMs": {
+          "type": "number",
+          "label": {
+            "en": "Loop guard time in ms",
+            "de": "Loop-Schutz-Zeit in ms"
+          },
+          "min": 100,
+          "xs": 12,
+          "sm": 6
+        }
+      }
+    },
+    "mappingsTab": {
+      "type": "panel",
+      "label": {
+        "en": "Mappings",
+        "de": "Mappings"
+      },
+      "items": {
+        "mappings": {
+          "type": "table",
+          "label": {
+            "en": "State mappings",
+            "de": "Datenpunkt-Mappings"
+          },
+          "import": true,
+          "export": true,
+          "showSecondAddAt": 10,
+          "xs": 12,
+          "sm": 12,
+          "items": [
+            {
+              "attr": "enabled",
+              "type": "checkbox",
+              "title": {
+                "en": "Active",
+                "de": "Aktiv"
+              },
+              "default": true,
+              "width": "70px"
+            },
+            {
+              "attr": "bidirectional",
+              "type": "checkbox",
+              "title": {
+                "en": "Reverse",
+                "de": "Rueckrichtung"
+              },
+              "tooltip": {
+                "en": "Only available if exactly one target state is configured.",
+                "de": "Nur verfuegbar, wenn genau ein Ziel-Datenpunkt konfiguriert ist."
+              },
+              "disabled": "data.target2 || data.target3 || data.target4 || data.target5",
+              "default": false,
+              "width": "110px"
+            },
+            {
+              "attr": "name",
+              "type": "text",
+              "title": {
+                "en": "Name",
+                "de": "Name"
+              },
+              "width": "170px"
+            },
+            {
+              "attr": "source",
+              "type": "objectId",
+              "title": {
+                "en": "Source state",
+                "de": "Quell-Datenpunkt"
+              },
+              "tooltip": {
+                "en": "ioBroker state id to watch, for example 0_userdata.0.source",
+                "de": "ioBroker State-ID die beobachtet wird, zum Beispiel 0_userdata.0.quelle"
+              },
+              "width": "320px"
+            },
+            {
+              "attr": "target1",
+              "type": "objectId",
+              "title": {
+                "en": "Target state 1",
+                "de": "Ziel-Datenpunkt 1"
+              },
+              "tooltip": {
+                "en": "First target state",
+                "de": "Erster Ziel-Datenpunkt"
+              },
+              "width": "320px"
+            },
+            {
+              "attr": "target2",
+              "type": "objectId",
+              "title": {
+                "en": "Target state 2",
+                "de": "Ziel-Datenpunkt 2"
+              },
+              "tooltip": {
+                "en": "Optional second target. Reverse direction is ignored if more than one target is configured.",
+                "de": "Optionales zweites Ziel. Rueckrichtung wird ignoriert, wenn mehr als ein Ziel eingetragen ist."
+              },
+              "width": "320px"
+            },
+            {
+              "attr": "target3",
+              "type": "objectId",
+              "title": {
+                "en": "Target state 3",
+                "de": "Ziel-Datenpunkt 3"
+              },
+              "tooltip": {
+                "en": "Optional third target. Reverse direction is ignored if more than one target is configured.",
+                "de": "Optionales drittes Ziel. Rueckrichtung wird ignoriert, wenn mehr als ein Ziel eingetragen ist."
+              },
+              "width": "320px"
+            },
+            {
+              "attr": "target4",
+              "type": "objectId",
+              "title": {
+                "en": "Target state 4",
+                "de": "Ziel-Datenpunkt 4"
+              },
+              "tooltip": {
+                "en": "Optional fourth target. Reverse direction is ignored if more than one target is configured.",
+                "de": "Optionales viertes Ziel. Rueckrichtung wird ignoriert, wenn mehr als ein Ziel eingetragen ist."
+              },
+              "width": "320px"
+            },
+            {
+              "attr": "target5",
+              "type": "objectId",
+              "title": {
+                "en": "Target state 5",
+                "de": "Ziel-Datenpunkt 5"
+              },
+              "tooltip": {
+                "en": "Optional fifth target. Reverse direction is ignored if more than one target is configured.",
+                "de": "Optionales fuenftes Ziel. Rueckrichtung wird ignoriert, wenn mehr als ein Ziel eingetragen ist."
+              },
+              "width": "320px"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
